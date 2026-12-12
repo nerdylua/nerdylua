@@ -1,7 +1,6 @@
-![OpBento](./opbento.png)
+# Hey, I'm Nihaal
 
-## About me
-- I am a student focused on learning Web Development and Algorithms, with a dabble in Cybersec :)
+- CS undergrad from India who'd rather ship something that works than something clever.
 - You can reach me at: nihaalsp7@gmail.com
   
 <img src="https://komarev.com/ghpvc/?username=nerdylelouch" alt="Profile views" />
